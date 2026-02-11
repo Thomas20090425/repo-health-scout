@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-health-scout"
+version = "0.1.0"
+description = "CLI scanner for local Git repository hygiene and maintenance signals"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Thomas20090425"}]
+license = {text = "MIT"}
+
+[project.scripts]
+repo-health-scout = "repo_health_scout.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
